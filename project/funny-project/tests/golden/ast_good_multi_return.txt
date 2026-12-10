@@ -1,0 +1,21 @@
+function swap(a:int, b:int) returns x:int, y:int @1:1
+  requires=Bool true
+  ensures=Bool false
+  Block @1:41
+    Assign x = @2:5
+      Var b @2:9
+    Assign y = @3:5
+      Var a @3:9
+
+function main() returns r:int @6:1
+  requires=Bool true
+  ensures=Bool false
+  Block @6:22
+    AssignTuple x, y = swap(...) @7:5
+      arg=Num 1
+      arg=Num 2
+    Assign r = @8:5
+      Bin -
+       Var x @8:9
+       Var y @8:13
+

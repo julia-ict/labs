@@ -1,0 +1,20 @@
+CFG sum
+  B0:
+    i = 0
+    r = 0
+    (конец)
+    -> B1
+  B1 [L%1]:
+    if i < n goto L%2 else goto L%3
+    -> B2, B3
+  B2 [L%2]:
+    t%1 = r + i
+    r = t%1
+    t%2 = i + 1
+    i = t%2
+    goto L%1
+    -> B1
+  B3 [L%3]:
+    ret (r)
+    -> (выход)
+

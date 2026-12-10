@@ -1,0 +1,14 @@
+функция sum(n:int) returns (r:int)
+  i = 0
+  r = 0
+  L%1:
+  if i < n goto L%2 else goto L%3
+  L%2:
+  t%1 = r + i
+  r = t%1
+  t%2 = i + 1
+  i = t%2
+  goto L%1
+  L%3:
+  ret (r)
+

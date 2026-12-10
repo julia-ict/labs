@@ -1,0 +1,5 @@
+функция main (после оптимизаций)() returns (r:int)
+  r = 7
+  ret (r)
+  # статистика: {'folded_consts': 0, 'dead_removed': 2}
+

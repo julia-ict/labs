@@ -1,0 +1,5 @@
+// Чтение за границами массива: ArrayIndexOutOfBoundsException
+main() returns r:int uses a {
+    a[0] = 1;
+    r = a[5];
+}

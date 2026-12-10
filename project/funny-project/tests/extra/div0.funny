@@ -1,0 +1,4 @@
+// Деление на ноль: JVM ArithmeticException, интерпретатор — DivisionByZero
+main() returns r:int {
+    r = 1 / 0;
+}
